@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salford Travel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#f2efec;
+    padding:40px;
+}
+
+
+.container{
+    background:#fff;
+    border-radius:25px;
+    padding:25px 35px 55px 35px;
+    max-width:1200px;
+    margin:auto;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+    position:relative;
+}
+
+
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:600;
+    font-size:20px;
+}
+
+
+.logo span:first-child{
+    display:inline-block;
+    animation: rotate 6s linear infinite;
+}
+
+.brand-name{
+    position:relative;
+    transition:0.4s;
+}
+
+.brand-name:hover{
+    letter-spacing:2px;
+    color:#4aa3c5;
+}
+
+
+@keyframes rotate{
+    from{ transform:rotate(0deg); }
+    to{ transform:rotate(360deg); }
+}
+
+
+.nav-links{
+    display:flex;
+    gap:35px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    position:relative;
+    transition:0.3s;
+}
+
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0%;
+    height:2px;
+    background:#4aa3c5;
+    transition:0.4s;
+}
+
+.nav-links a:hover{
+    color:#4aa3c5;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+
+.signup-btn{
+    background:#4aa3c5;
+    color:#fff;
+    padding:10px 22px;
+    border-radius:25px;
+    border:none;
+    cursor:pointer;
+    font-weight:500;
+    transition:0.3s ease;
+}
+
+.signup-btn:hover{
+    background:#3589a8;
+    transform:translateY(-3px);
+    box-shadow:0 8px 15px rgba(0,0,0,0.15);
+}
+
+
+
+.hero{
+    position:relative;
+    border-radius:25px;
+    overflow:hidden;
+}
+
+.hero img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:25px;
+    filter:brightness(0.9);
+}
+
+
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    text-align:center;
+    color:white;
+    animation: fadeUp 1.2s ease;
+}
+
+.hero-text h1{
+    font-size:52px;
+    font-weight:700;
+    letter-spacing:3px;
+}
+
+.hero-text p{
+    margin-top:15px;
+    font-size:17px;
+    font-weight:300;
+}
+
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translate(-50%, -40%);
+    }
+    to{
+        opacity:1;
+        transform:translate(-50%, -50%);
+    }
+}
+
+
+
+.search-box{
+    position:absolute;
+    bottom:-28px;  
+    left:50%;
+    transform:translateX(-50%);
+    background:#fff;
+    width:90%;
+    padding:25px 30px;
+    border-radius:50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+
+.search-item{
+    display:flex;
+    flex-direction:column;
+    font-size:14px;
+}
+
+.search-item span{
+    color:gray;
+    font-size:12px;
+    margin-bottom:5px;
+}
+
+
+.search-btn{
+    background:#4aa3c5;
+    border:none;
+    color:white;
+    padding:14px 35px;
+    border-radius:35px;
+    cursor:pointer;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.search-btn:hover{
+    background:#3589a8;
+    transform:scale(1.05);
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="navbar">
+        <div class="logo">
+            <span>🌍</span>
+            <div class="brand-name">Salford Travel</div>
+        </div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Tours</a>
+            <a href="#">Blog</a>
+            <a href="#">About</a>
+        </div>
+
+        <button class="signup-btn">Sign Up</button>
+    </div>
+
+
+    <div class="hero">
+        <img src="beach.jpg" alt="Beach">
+
+        <div class="hero-text">
+            <h1>LET'S EXPLORE<br>THE WORLD</h1>
+            <p>Book trips and explore new destinations with ease from anywhere</p>
+        </div>
+
+
+        <div class="search-box">
+            <div class="search-item">
+                <span>Destination</span>
+                Bali
+            </div>
+
+            <div class="search-item">
+                <span>Check in</span>
+                Dec 28, 2024
+            </div>
+
+            <div class="search-item">
+                <span>Check out</span>
+                Jan 3, 2025
+            </div>
+
+            <div class="search-item">
+                <span>Guests</span>
+                3 Guests
+            </div>
+
+            <button class="search-btn">Search</button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
